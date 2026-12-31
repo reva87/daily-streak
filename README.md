@@ -28,3 +28,11 @@ The same PWA works as a website in desktop/mobile browsers. This package is not 
 
 ## Important data note
 Data is saved in the browser's local storage on each device. It does not automatically sync between devices. Use Settings → Export backup to keep a copy, then Import backup on another device.
+daily-streak/
+│
+├── index.html
+├── style.css
+├── app.js
+├── manifest.webmanifest
+├── sw.js
+└── icon.svg
