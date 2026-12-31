@@ -1,0 +1,16 @@
+{
+  "name": "Daily Streak",
+  "short_name": "Daily Streak",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f6fb",
+  "theme_color": "#f5f3ff",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
